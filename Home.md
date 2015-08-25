@@ -37,9 +37,12 @@ Finally, download the ForexConnectAPI from the DailyFX /Forum Home/Automated Tra
 http://www.dailyfx.com/forex_forum/forexconnect/392705-forexconnect-api-subscribe-updates-3.html, go to the last page of the thread to get the latest stable release of Win64.  As of this writing the most recent post with release details was 06/26/2014.  Run the install.
 
 Manually update the fxcore2 references in the properties for the fxCoreLink and fxModelDemo projects to point to your installed location for fxcore2.dll, something like C:\Program Files\Candleworks\ForexConnectAPIx64\bin\net\dotnet40\fxcore2.dll.  Another setup step is required to get all the libraries for runtime.  Right-mouse button click on the fxModelDemo project and select Properties at the bottom.  The properties page opens, make sure the properties resemble those seen here,
+
 ![Build page settings](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Install/BuildSettings.JPG)
 
 Add the post build step to the Build Events properties like those seen here,
+
+![Post build event copy files](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Install/BuildPostEvent.JPG)
 
 Now, build the solution by selecting main menu Build/Rebuild Solution.
 
@@ -48,12 +51,15 @@ Now, build the solution by selecting main menu Build/Rebuild Solution.
 
 Run the demo by clicking the Start button.  You should see this message box because login credentials have not been supplied yet, click OK,
 
+![Login failed message](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Run/WarnLoginFailSim.JPG)
 
 This is the initial PipSeq Demo UI,
 
+![Demo initial screen](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Run/DemoInitial.JPG)
+
 Exercise the expert by replaying the included journal.  Under "Select pairs" click "Clear all" then check just the AUD/JPY pair at the top of the list.  Under "Journal" select the "Read" radio button.  Under "Python expert" click "Run".  You should see the following activity in the bottom display,
 
-
+![Running the demo from the journal](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Run/DemoRunRead.JPG)
 
 
 
