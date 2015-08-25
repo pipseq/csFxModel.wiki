@@ -37,6 +37,7 @@ Finally, download the ForexConnectAPI from the DailyFX /Forum Home/Automated Tra
 http://www.dailyfx.com/forex_forum/forexconnect/392705-forexconnect-api-subscribe-updates-3.html, go to the last page of the thread to get the latest stable release of Win64.  As of this writing the most recent post with release details was 06/26/2014.  Run the install.
 
 Manually update the fxcore2 references in the properties for the fxCoreLink and fxModelDemo projects to point to your installed location for fxcore2.dll, something like C:\Program Files\Candleworks\ForexConnectAPIx64\bin\net\dotnet40\fxcore2.dll.  Another setup step is required to get all the libraries for runtime.  Right-mouse button click on the fxModelDemo project and select Properties at the bottom.  The properties page opens, make sure the properties resemble those seen here,
+![Build page settings](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Install/BuildSettings.JPG)
 
 Add the post build step to the Build Events properties like those seen here,
 
