@@ -1,6 +1,6 @@
 Welcome to the csFxModel wiki!
 
-# PipSeq Demo Tutorial
+# PipSeq Demo
 
 [Under construction]
 
@@ -16,3 +16,9 @@ The PipSeq trading model is built on .NET and written in c#.  It supports develo
 
 The PipSeq trading model supports a journaling mechanism that captures historical price and continuous price update information for selected currency pairs.  The journal can be played back exercising the experts with the same behavior they exhibited during the real-time feed.  The PipSeq Demo contains a sample journal allowing the demonstration of the python expert before the user supplies credentials for an account to receive the real-time feed.
 
+
+## Installation
+
+Load Visual Studio 2015 Community Edition or the most current version.
+
+Download a zip of the PipSeq Demo project from 
