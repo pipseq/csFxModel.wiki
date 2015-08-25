@@ -19,6 +19,25 @@ The PipSeq trading model supports a journaling mechanism that captures historica
 
 ## Installation
 
-Load Visual Studio 2015 Community Edition or the most current version.
+Load Visual Studio 2015 Community Edition or the most current version on your pc.
 
-Download a zip of the PipSeq Demo project from 
+Download a zip of the PipSeq Demo project from https://github.com/pipseq/csFxModel.
+
+Double click on the PipSeq.sln file in the root folder.
+
+Before building the solution, required libraries must be added.
+
+Open the NuGet Package Manager from the right-mouse-button context menu on the fxModelDemo project.  
+
+Search for "IronPython" (the open-source implementation of Python), select it and choose "Install."  This will update all the library references in the solution and creates a "Packages" folder in the solution folder.
+
+Search for NewtonSoft.Json (Json.NET JSON framework), select it and choose "Install."  This will update all the library references in the solution.
+
+Download the TicTacTec.TA.Library (Open-Source Managed .NET, TA-Lib on .NET), go to http://ta-lib.org/hdr_dw.html and download ta-lib-0.4.0-msvc.zip.  Extract the TA-Lib-Core.dll from the ta-lib-0.4.0-msvc.zip\ta-lib\dotnet\src\Debug directory.  An easy way to manage this library is to create a "lib" folder in the solution folder placing the TA-Lib-Core.dll there.  Manually update the TA-Lib-Core references in the properties of the fxCoreLink, fxCoreLinkTests and fxModelDemo projects.
+
+Finally, download the ForexConnectAPI from the DailyFX /Forum Home/Automated Trading/FXProgrammers/ForexConnect/ ForexConnect API at 
+http://www.dailyfx.com/forex_forum/forexconnect/392705-forexconnect-api-subscribe-updates-3.html, go to the last page of the thread to get the latest stable release of Win64.  As of this writing the most recent post with release details was 06/26/2014.
+
+
+
+
