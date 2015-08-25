@@ -19,7 +19,7 @@ The PipSeq trading model supports a journaling mechanism that captures historica
 
 ## Installation
 
-Load Visual Studio 2015 Community Edition or the most current version on your pc.
+Load Visual Studio 2015 Community Edition or the most current version on your pc, from https://www.visualstudio.com/downloads/download-visual-studio-vs.  Add the Python Tools for Visual Studio package found at http://microsoft.github.io/PTVS/.
 
 Download a zip of the PipSeq Demo project from https://github.com/pipseq/csFxModel.
 
@@ -36,7 +36,22 @@ Search for NewtonSoft.Json (Json.NET JSON framework), select it and choose "Inst
 Download the TicTacTec.TA.Library (Open-Source Managed .NET, TA-Lib on .NET), go to http://ta-lib.org/hdr_dw.html and download ta-lib-0.4.0-msvc.zip.  Extract the TA-Lib-Core.dll from the ta-lib-0.4.0-msvc.zip\ta-lib\dotnet\src\Debug directory.  An easy way to manage this library is to create a "lib" folder in the solution folder placing the TA-Lib-Core.dll there.  Manually update the TA-Lib-Core references in the properties of the fxCoreLink, fxCoreLinkTests and fxModelDemo projects.
 
 Finally, download the ForexConnectAPI from the DailyFX /Forum Home/Automated Trading/FXProgrammers/ForexConnect/ ForexConnect API at 
-http://www.dailyfx.com/forex_forum/forexconnect/392705-forexconnect-api-subscribe-updates-3.html, go to the last page of the thread to get the latest stable release of Win64.  As of this writing the most recent post with release details was 06/26/2014.
+http://www.dailyfx.com/forex_forum/forexconnect/392705-forexconnect-api-subscribe-updates-3.html, go to the last page of the thread to get the latest stable release of Win64.  As of this writing the most recent post with release details was 06/26/2014.  Run the install.
+
+Manually update the fxcore2 references in the properties for the fxCoreLink and fxModelDemo projects to point to your installed location for fxcore2.dll, something like C:\Program Files\Candleworks\ForexConnectAPIx64\bin\net\dotnet40\fxcore2.dll.  Another setup step is required to get all the libraries for runtime.  Right-mouse button click on the fxModelDemo project and select Properties at the bottom.  The properties page opens, make sure the properties resemble those seen here,
+
+Add the post build step to the Build Events properties like those seen here,
+
+Now, build the solution by selecting main menu Build/Rebuild Solution.
+
+Run the demo by clicking the Start button.  You should see this message box because login credentials have not been supplied yet, click OK,
+
+
+This is the initial PipSeq Demo UI,
+
+Exercise the expert by replaying the included journal.  Under "Select pairs" click "Clear all" then check just the AUD/JPY pair at the top of the list.  Under "Journal" select the "Read" radio button.  Under "Python expert" click "Run".  You should see the following activity in the bottom display,
+
+
 
 
 
