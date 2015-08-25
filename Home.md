@@ -2,8 +2,6 @@ Welcome to the csFxModel wiki!
 
 # PipSeq Demo
 
-[Under construction]
-
 PipSeq is a forex transactional trading model that connects to the FXCM ForexConnectAPI.
 PipSeq supports development of automated forex trading strategies, referred to as experts.  An expert is developed which implements an interface containing the following methods:
 
@@ -43,6 +41,9 @@ Manually update the fxcore2 references in the properties for the fxCoreLink and 
 Add the post build step to the Build Events properties like those seen here,
 
 Now, build the solution by selecting main menu Build/Rebuild Solution.
+
+
+## Run the Demo
 
 Run the demo by clicking the Start button.  You should see this message box because login credentials have not been supplied yet, click OK,
 
