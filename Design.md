@@ -5,10 +5,10 @@
 ![Integration Architecture diagram](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Doc/Integration%20Architecture.jpg)
 
 
-### Eventing
+#### Eventing
 
 
-### Use of single-threaded queuing
+#### Use of single-threaded queuing
 
 
 ### Table management
