@@ -4,6 +4,19 @@
 
 ![Integration Architecture diagram](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Doc/Integration%20Architecture.jpg)
 
+
+# Eventing
+
+
+# Use of single-threaded queuing
+
+
+# Table management
+
+
+# Expert interface
+
+
 ## Assumptions
 
 From ForexConnect API SDK.NET (ForexConnectAPINET.chm)
