@@ -2,8 +2,7 @@
 
 ## Integration Architecture
 
-
-[Integration Architecture diagram](https://docs.google.com/drawings/d/15qtJtezi1PqskX89YxchtDeoE3kECOZ_EYVA-g20-rc/edit?usp=sharing)
+![Integration Architecture diagram](https://docs.google.com/drawings/d/15qtJtezi1PqskX89YxchtDeoE3kECOZ_EYVA-g20-rc/edit?usp=sharing)
 
 ## Assumptions
 
