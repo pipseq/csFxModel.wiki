@@ -1,5 +1,8 @@
 # PipSeq fxCoreLink Design
 
+## Integration Architecture
+
+
 ## Assumptions
 
 From ForexConnect API SDK.NET (ForexConnectAPINET.chm)
