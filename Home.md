@@ -25,7 +25,7 @@ Double click on the PipSeq.sln file in the root folder.
 
 Before building the solution, required libraries must be added.
 
-Open the NuGet Package Manager from the right-mouse-button context menu on Solution'PipSeq'.  By installing or updating at this level all projects are handled.  
+Open the NuGet Package Manager from the right-mouse-button context menu on Solution'PipSeq' in the Solution Explorer.  By installing or updating at this level all projects are handled.  
 
 Search for "IronPython" (the open-source implementation of Python), select it and choose "Install."  This will update all the library references in the solution and creates a "Packages" folder in the solution folder.
 
