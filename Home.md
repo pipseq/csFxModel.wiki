@@ -65,6 +65,15 @@ Exercise the expert by replaying the included journal.  Under "Select pairs" cli
 
 ![Running the demo from the journal](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Run/DemoRunRead.JPG)
 
+To run a c# expert, click the "Stop Experts" button, then in the "C# expert" dropdown, choose the MACD Expert Strategy, then click the "C# expert" "Run" button.  You should see the following,
+
+![Running the demo from the journal](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Run/DemoRunReadCS.JPG)
+
+To run a c# expert across more than one pair, uder "Select pairs" click "Select all".  Click the "Stop Experts" button to stop the previous run.  With the MACD Expert Strategy still selected click the "C# expert" "Run" button.  You should see the following,
+
+![Running the demo from the journal](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Run/DemoRunReadCS2.JPG)
+
+
 
 
 
