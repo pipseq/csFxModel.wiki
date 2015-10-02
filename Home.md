@@ -49,9 +49,13 @@ Now, build the solution by selecting main menu Build/Rebuild Solution.
 
 ## Run the Demo
 
-Run the demo by clicking the Start button.  You should see this message box because login credentials have not been supplied yet, click OK,
+Run the demo by clicking the Start button.  
+
+<!-- COMMENTED
+You should see this message box because login credentials have not been supplied yet, click OK,
 
 ![Login failed message](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Run/WarnLoginFailSim.JPG)
+-->
 
 This is the initial PipSeq Demo UI,
 
