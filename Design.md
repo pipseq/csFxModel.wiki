@@ -5,19 +5,12 @@
 ![Integration Architecture diagram](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Doc/Integration%20Architecture.jpg)
 
 
-#### Eventing
+The main elements of this approach include event handling, use of single-threaded queuing, table management and a simplified Expert interface.
 
 Integration with the forexConnectAPI and O2GTableManager usage requires an eventing architecture.  For example, to receive Order event add or delete notifications from the O2GOrdersTable, event handlers are registered with order's table.  As add or delete order row events occur, the registered handler methods are called with the order row information.
 
 In the forexCoreLink library, the registration and event handlers are managed.  For an order add event, the order row data of interest is placed on a queue.  A single dedicated thread manages moving the order data from the queue to an internal order dictionary where it remains until an order delete event causes it to be removed.  Orders, trade positions and closed positions are handled in this way.  Offers, or price changes on pairs, are handled with a change notification handler.  The price information is then propagated to subscribers including expert implementations through the priceUpdate() method, and an internal price data model.  The price data model is initialized from the server with historical data for selected pairs, typically 60 bars.  It is then updated with price change events and periodically rolled up into the supported timeframes such as m5 or H1.  An internal timer manages sending time update events for selected timeframes to experts through the timeUpdate() method.
 
-#### Use of single-threaded queuing
-
-
-#### Table management
-
-
-#### Expert interface
 
 
 ## Assumptions
