@@ -5,7 +5,7 @@
 ![Integration Architecture diagram](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Doc/Integration%20Architecture.jpg)
 
 
-The main elements of this approach include event handling, use of single-threaded queuing, table management and a simplified Expert interface.
+The main elements of this approach include event handling, implementation of a producer-consumer pattern, table management and a simplified Expert interface.
 
 Integration with the forexConnectAPI and O2GTableManager usage requires an eventing architecture.  For example, to receive Order event add or delete notifications from the O2GOrdersTable, event handlers are registered with order's table.  As add or delete order row events occur, the registered handler methods are called with the order row information.
 
