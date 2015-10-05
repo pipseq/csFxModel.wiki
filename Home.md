@@ -31,7 +31,7 @@ Download the TicTacTec.TA.Library (Open-Source Managed .NET, TA-Lib on .NET), go
 Download the ForexConnectAPI from the DailyFX /Forum Home/Automated Trading/FXProgrammers/ForexConnect/ ForexConnect API at 
 http://www.dailyfx.com/forex_forum/forexconnect/392705-forexconnect-api-subscribe-updates-3.html, go to the last page of the thread to get the latest stable release of **Win64**.  As of this writing the most recent post with release details was 06/26/2014.  Run the setup, installing the APIx64 binaries in the recommended location under "C:\Program Files".
 
-Now, build the solution by selecting main menu "Rebuild" Solution.
+Now, build the solution by selecting main menu "Build\Rebuild Solution".
 
 
 
