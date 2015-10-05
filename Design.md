@@ -15,6 +15,8 @@ In the forexCoreLink library, the registration and event handlers are managed.  
 
 ## Assumptions
 
+#### Table Approach
+
 From ForexConnect API SDK.NET (ForexConnectAPINET.chm)
 class O2GTableManager  
 
@@ -34,3 +36,7 @@ class O2GTableManager
 
 Design note: Given the need to satisfy generalized application requirements, use of the table manager simplifies the model implementation layer by making tables available with calculated fields.  The performance overhead risks are outweighed by the benefits, and any performance issues can be mitigated by appropriate resources.
 
+
+#### TA-Lib Usage
+
+There is no standard for technical indicator results, except perhaps for the original author's stated intentions for a given indicator.  When differences appear between indicator implementations we can only try to understand the differences and how they might impact our trading decisions.  Given differences are noted between some FXCM indicator and [TA-Lib](http://ta-lib.org/) indicator results, this [spreadsheet](https://docs.google.com/spreadsheets/d/1dCELcoVrfs9rK6ljvNHy5RYv9RJNCYYceqE1gnAhQ2c/edit?usp=sharing) was created to graphically illustrate the differences found over real data.
