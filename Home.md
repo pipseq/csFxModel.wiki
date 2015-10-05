@@ -35,7 +35,7 @@ If you install APIx64 binaries there is no need to change project references.  I
 
 ![Build page settings](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Install/BuildSettings.JPG)
 
-Add the post build step to the Build Events properties like those seen here,
+Add the post build step to the Build Events properties like those seen here.  If you installed forexConnectAPI in the standard location you should not need to add or change any properties.
 
 ![Post build event copy files](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Install/BuildPostEvent.JPG)
 
