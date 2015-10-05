@@ -21,36 +21,18 @@ Load Visual Studio 2015 Community Edition or the most current version on your pc
 
 Download a zip of the PipSeq Demo project from https://github.com/pipseq/csFxModel.
 
-Double click on the PipSeq.sln file in the root folder.
+Double click on the PipSeq.sln file in the root folder to open Visual Studio on the solution.
 
-Before building the solution, required libraries must be added.  Two of the libraries (NewtonSoft and IronPython) are managed by NuGet, installs and updates should be handled automatically during the build.  If after the build you are missing references to these libraries perform a NuGet reinstall as described below.
+Before building the solution, required libraries must be added.
+
+Download the TicTacTec.TA.Library (Open-Source Managed .NET, TA-Lib on .NET), go to http://ta-lib.org/hdr_dw.html and download ta-lib-0.4.0-msvc.zip.  Extract the TA-Lib-Core.dll from the ta-lib-0.4.0-msvc.zip\ta-lib\dotnet\src\Debug directory.  An easy way to manage this library is to create a "lib" folder in the solution folder placing the TA-Lib-Core.dll there.  A reference should already exist to this location for the projects referencing the library.
 
 
-Download the TicTacTec.TA.Library (Open-Source Managed .NET, TA-Lib on .NET), go to http://ta-lib.org/hdr_dw.html and download ta-lib-0.4.0-msvc.zip.  Extract the TA-Lib-Core.dll from the ta-lib-0.4.0-msvc.zip\ta-lib\dotnet\src\Debug directory.  An easy way to manage this library is to create a "lib" folder in the solution folder placing the TA-Lib-Core.dll there.  If the references don't already exist, manually update the TA-Lib-Core references in the References of the fxCoreLink, fxCoreLinkTests and fxModelDemo projects.
-
-Finally, download the ForexConnectAPI from the DailyFX /Forum Home/Automated Trading/FXProgrammers/ForexConnect/ ForexConnect API at 
-http://www.dailyfx.com/forex_forum/forexconnect/392705-forexconnect-api-subscribe-updates-3.html, go to the last page of the thread to get the latest stable release of Win64.  As of this writing the most recent post with release details was 06/26/2014.  Run the install.
-
-If you install APIx64 binaries there is no need to change project references.  If you install APIx86, you must manually update the fxcore2 references in the properties for the fxCoreLink and fxModelDemo projects to point to your installed location for fxcore2.dll, something like C:\Program Files (x86)\Candleworks\ForexConnectAPIx86\bin\net\dotnet40\fxcore2.dll.  Another setup step is required to get all the libraries for runtime.  Right-mouse button click on the fxModelDemo project and select Properties at the bottom.  The properties page opens, make sure the properties resemble those seen here.  Note the assumption for an x64 architecture.
-
-![Build page settings](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Install/BuildSettings.JPG)
-
-Add the post build step to the Build Events properties like those seen here.  If you installed forexConnectAPI in the standard location you should not need to add or change any properties.
-
-![Post build event copy files](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Install/BuildPostEvent.JPG)
+Download the ForexConnectAPI from the DailyFX /Forum Home/Automated Trading/FXProgrammers/ForexConnect/ ForexConnect API at 
+http://www.dailyfx.com/forex_forum/forexconnect/392705-forexconnect-api-subscribe-updates-3.html, go to the last page of the thread to get the latest stable release of **Win64**.  As of this writing the most recent post with release details was 06/26/2014.  Run the setup, installing the APIx64 binaries in the recommended location under "C:\Program Files".
 
 Now, build the solution by selecting main menu "Rebuild" Solution.
 
-
-##### NuGet Reinstall
-
-Take this step only if you have issues with the libraries managed by NuGet.
-
-Open the NuGet Package Manager from the right-mouse-button context menu on Solution'PipSeq' in the Solution Explorer.  By installing or updating at this level all projects are handled.  
-
-Search for "IronPython" (the open-source implementation of Python), and select it.  Projects referencing IronPython are already selected, choose "Uninstall" and when completed, choose "Install."  This will update all the library references in the solution and managed through the "Packages" folder in the solution folder.
-
-Next, search for NewtonSoft.Json (Json.NET JSON framework), select it and perform the reinstall.  This will update all the library references in the solution.
 
 
 ## Run the Demo
