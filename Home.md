@@ -23,7 +23,7 @@ Download a zip of the PipSeq Demo project from https://github.com/pipseq/csFxMod
 
 Double click on the PipSeq.sln file in the root folder.
 
-Before building the solution, required libraries must be added.  Two of the libraries (NewtonSoft and IronPython) are managed by NuGet, installs and updates should be handled automatically during the build.  If after the build you are missing references to these libraries perform a NuGet uninstall and install as described below.
+Before building the solution, required libraries must be added.  Two of the libraries (NewtonSoft and IronPython) are managed by NuGet, installs and updates should be handled automatically during the build.  If after the build you are missing references to these libraries perform a NuGet reinstall as described below.
 
 
 Download the TicTacTec.TA.Library (Open-Source Managed .NET, TA-Lib on .NET), go to http://ta-lib.org/hdr_dw.html and download ta-lib-0.4.0-msvc.zip.  Extract the TA-Lib-Core.dll from the ta-lib-0.4.0-msvc.zip\ta-lib\dotnet\src\Debug directory.  An easy way to manage this library is to create a "lib" folder in the solution folder placing the TA-Lib-Core.dll there.  Manually update the TA-Lib-Core references in the properties of the fxCoreLink, fxCoreLinkTests and fxModelDemo projects.
