@@ -39,7 +39,7 @@ Add the post build step to the Build Events properties like those seen here.  If
 
 ![Post build event copy files](https://github.com/pipseq/csFxModel-Training/blob/master/PipSeqDemo/Install/BuildPostEvent.JPG)
 
-Now, build the solution by selecting main menu Build/Rebuild Solution.
+Now, build the solution by selecting main menu "Rebuild" Solution.
 
 
 ##### NuGet Reinstall
