@@ -16,4 +16,4 @@ Enter your demo account credentials into the properties.xml file as seen here.
 
 Save the properties.xml file back to the var\config folder.  Restart the PipSeq demo, it should login to your account.  If there is any issue, a dialog box will be displayed with a description.
 
-This same process is used to configure a live trading account, an account you have funded.  When entering live account credentials the connection type is "Real".  IMPORTANT--the credentials (user name and password) are not encrypted in the properties file, take care to safeguard access to this information.  T
+This same process is used to configure a live trading account, an account you have funded.  When entering live account credentials the connection value is "Real".  IMPORTANT--the credentials (user name and password) are not encrypted in the properties file, take care to safeguard access to this information.
